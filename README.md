@@ -1,16 +1,23 @@
-## Hi there 👋
+## Hi, I’m Elsa! 👋
 
-<!--
-**elsafranco/elsafranco** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a Computer Science student at Florida International University enrolled in the accelerated BS/MS program. I’m focused on building strong foundations in software development through coursework and practical projects.
 
-Here are some ideas to get you started:
+## Technical Skills
+- **Languages:** Java, C, SQL
+- **Core Topics:** Data Structures, Database Management, Software Engineering, Systems Programming
+- **Database Skills:** Relational Databases, SQL Queries, Basic Schema Design
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Experience & Coursework
+- Academic experience assisting with undergraduate courses through code review and technical feedback
+- Experience implementing and analyzing fundamental data structures and algorithms
+- Experience working with relational databases, including writing SQL queries and designing basic schemas
+- Practice debugging code, understanding program behavior, and applying core software engineering principles
+
+## Interests
+- Software Engineering
+- Backend and database-focused development
+- Data-driven applications
+- Continued learning in systems-level programming
+
+## Career Goals
+I aim to pursue a software engineering role focused on backend and database-driven development, where I can apply strong core CS fundamentals and continue growing through real-world project experience.
