@@ -1,6 +1,6 @@
 ## Hi, I’m Elsa! 👋
 
-I’m a Computer Science student at Florida International University enrolled in the accelerated BS/MS program. I’m focused on building strong foundations in software development through coursework and practical projects.
+I’m a Computer Science student in the Honors College at Florida International University, enrolled in the accelerated BS/MS program. I’m focused on building strong foundations in software development through coursework and practical projects.
 
 ## Technical Skills
 - **Languages:** Java, C, SQL
